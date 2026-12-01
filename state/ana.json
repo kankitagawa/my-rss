@@ -136,7 +136,7 @@
       "first_seen": "2026-09-20T01:31:28.318166+00:00"
     },
     "https://tsubasa.ana.co.jp/entertainment/fortune/oricha_uranai_2026/": {
-      "title": "【11月の運勢】カリブの神話であなたの運勢が丸わかり！ オリチャ占い2026",
+      "title": "【12月の運勢】カリブの神話であなたの運勢が丸わかり！ オリチャ占い2026",
       "url": "https://tsubasa.ana.co.jp/entertainment/fortune/oricha_uranai_2026/",
       "published": "2026-08-31T12:56:00+09:00",
       "author": "",
@@ -666,8 +666,113 @@
       "published": "2026-11-30T10:00:00+09:00",
       "author": "",
       "first_seen": "2026-11-30T02:43:17.947411+00:00"
+    },
+    "https://tsubasa.ana.co.jp/ana-report/aisatsu/aisatsu_202612/": {
+      "title": "12月のごあいさつ 冬の光に包まれるイタリアへ",
+      "url": "https://tsubasa.ana.co.jp/ana-report/aisatsu/aisatsu_202612/",
+      "published": "2026-12-01T12:00:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/travel/int/italy_tuscany202612/italy_tuscany02/": {
+      "title": "トスカーナの薬草博物館を訪ねて 中世から受け継がれる植物の知恵",
+      "url": "https://tsubasa.ana.co.jp/travel/int/italy_tuscany202612/italy_tuscany02/",
+      "published": "2026-12-01T11:59:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/travel/dom/okinawa202612/okinawa202612-01/": {
+      "title": "沖縄の伝統文化「エイサー」と「三線」 音に受け継がれる歴史と人々の想い",
+      "url": "https://tsubasa.ana.co.jp/travel/dom/okinawa202612/okinawa202612-01/",
+      "published": "2026-11-30T13:04:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/ana-report/ryugi/ryugi_2026-12-en-zh/": {
+      "title": "The pride of the “Ryobi Style” that has supported both ANA and JAL",
+      "url": "https://tsubasa.ana.co.jp/ana-report/ryugi/ryugi_2026-12-en-zh/",
+      "published": "2026-11-30T13:03:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/ana-report/ryugi/ryugi_2026-12/": {
+      "title": "ANAとJAL ふたつの翼を支え続けた「両備スタイル」の誇り",
+      "url": "https://tsubasa.ana.co.jp/ana-report/ryugi/ryugi_2026-12/",
+      "published": "2026-11-30T13:03:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/lifestyle/local-premium/local-premium-50dom-2/": {
+      "title": "大阪のアートカフェ＆東京の穴場銭湯 ANA社員おすすめの癒やしスポット2選",
+      "url": "https://tsubasa.ana.co.jp/lifestyle/local-premium/local-premium-50dom-2/",
+      "published": "2026-11-30T13:02:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/culture/art/japan-experience-simone-legno/": {
+      "title": "世界的ポップアーティストのシモーネ・レーニョが語る、創作の源泉と日本・イタリア両国の魅力",
+      "url": "https://tsubasa.ana.co.jp/culture/art/japan-experience-simone-legno/",
+      "published": "2026-11-30T13:02:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/obatala2612/": {
+      "title": "【12月の運勢】精霊数0 オバタラの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/obatala2612/",
+      "published": "2026-11-30T13:00:05+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/elegua2612/": {
+      "title": "【12月の運勢】精霊数1 エレグアの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/elegua2612/",
+      "published": "2026-11-30T12:59:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/ogun2612/": {
+      "title": "【12月の運勢】精霊数2 オグンの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/ogun2612/",
+      "published": "2026-11-30T12:58:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/ochoshi2612/": {
+      "title": "【12月の運勢】精霊数3 オチョシの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/ochoshi2612/",
+      "published": "2026-11-30T12:57:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/yemaya2612/": {
+      "title": "【12月の運勢】精霊数4 イェマヤーの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/yemaya2612/",
+      "published": "2026-11-30T12:56:45+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/ochun2612/": {
+      "title": "【12月の運勢】精霊数5 オチュンの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/ochun2612/",
+      "published": "2026-11-30T12:55:13+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/chango2612/": {
+      "title": "【12月の運勢】精霊数6 チャンゴーの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/chango2612/",
+      "published": "2026-11-30T12:54:13+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://tsubasa.ana.co.jp/entertainment/fortune/babaluaye2612/": {
+      "title": "【12月の運勢】精霊数7 ババルアイェの子＜翼の王国限定オリチャ占い＞",
+      "url": "https://tsubasa.ana.co.jp/entertainment/fortune/babaluaye2612/",
+      "published": "2026-11-30T12:53:19+09:00",
+      "author": "",
+      "first_seen": "2026-12-01T09:56:11.124335+00:00"
     }
   },
-  "last_checked": "2026-11-30T02:43:17.947411+00:00",
+  "last_checked": "2026-12-01T09:56:11.124335+00:00",
   "first_page_count": 30
 }
