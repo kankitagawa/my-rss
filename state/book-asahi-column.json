@@ -553,8 +553,22 @@
       "published": "2026-12-01T00:00:00+09:00",
       "author": "加賀直樹",
       "first_seen": "2026-12-01T09:56:11.124335+00:00"
+    },
+    "https://book.asahi.com/article/17090508": {
+      "title": "福祉国家の裏面の論理をえぐり出す「人間を分類する」 上村剛の新書速報！",
+      "url": "https://book.asahi.com/article/17090508",
+      "published": "2026-12-02T00:00:00+09:00",
+      "author": "上村剛",
+      "first_seen": "2026-12-02T16:48:04.002314+00:00"
+    },
+    "https://book.asahi.com/article/17090201": {
+      "title": "クマと生きる 人間が長らく忘れていたこと 伊藤秀倫",
+      "url": "https://book.asahi.com/article/17090201",
+      "published": "2026-12-02T00:00:00+09:00",
+      "author": "伊藤秀倫",
+      "first_seen": "2026-12-02T16:48:04.002314+00:00"
     }
   },
-  "last_checked": "2026-12-01T09:56:11.124335+00:00",
+  "last_checked": "2026-12-02T16:48:04.002314+00:00",
   "first_page_count": 12
 }
