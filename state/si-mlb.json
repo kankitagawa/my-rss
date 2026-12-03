@@ -1666,8 +1666,36 @@
       "published": "2026-12-01T13:00:02+00:00",
       "author": "Karl Rasmussen",
       "first_seen": "2026-12-02T16:48:04.002314+00:00"
+    },
+    "https://www.si.com/mlb/winners-losers-2026-pre-lockout-free-agency-period": {
+      "title": "Winners and Losers of MLB’s Pre-Lockout Free Agency Period",
+      "url": "https://www.si.com/mlb/winners-losers-2026-pre-lockout-free-agency-period",
+      "published": "2026-12-03T17:00:00+00:00",
+      "author": "Karl Rasmussen",
+      "first_seen": "2026-12-03T21:00:18.817903+00:00"
+    },
+    "https://www.si.com/mlb/five-best-free-agency-signings-2026-offseason": {
+      "title": "The Five Best Free Agency Signings of the MLB Offseason",
+      "url": "https://www.si.com/mlb/five-best-free-agency-signings-2026-offseason",
+      "published": "2026-12-03T13:00:01+00:00",
+      "author": "SI Staff",
+      "first_seen": "2026-12-03T21:00:18.817903+00:00"
+    },
+    "https://www.si.com/mlb/five-worst-free-agency-signings-2026-mlb-offseason": {
+      "title": "The Five Worst Free Agency Signings of the MLB Offseason",
+      "url": "https://www.si.com/mlb/five-worst-free-agency-signings-2026-mlb-offseason",
+      "published": "2026-12-03T12:59:00+00:00",
+      "author": "SI Staff",
+      "first_seen": "2026-12-03T21:00:18.817903+00:00"
+    },
+    "https://www.si.com/mlb/mlbpa-players-union-says-owners-lying-about-salary-cap-lockout": {
+      "title": "MLBPA Accuses MLB of ‘Lies’ About Salary Cap After Owners Initiate Lockout",
+      "url": "https://www.si.com/mlb/mlbpa-players-union-says-owners-lying-about-salary-cap-lockout",
+      "published": "2026-12-02T23:40:17+00:00",
+      "author": "Karl Rasmussen",
+      "first_seen": "2026-12-03T21:00:18.817903+00:00"
     }
   },
-  "last_checked": "2026-12-02T16:48:04.002314+00:00",
-  "first_page_count": 20
+  "last_checked": "2026-12-03T21:00:18.817903+00:00",
+  "first_page_count": 18
 }
