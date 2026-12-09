@@ -806,8 +806,22 @@
       "published": "2026-12-08T12:00:00+09:00",
       "author": "",
       "first_seen": "2026-12-08T07:07:08.806620+00:00"
+    },
+    "https://tsubasa.ana.co.jp/travel/int/italy_tuscany202612/italy_tuscany04/": {
+      "title": "トスカーナの修道院を訪ねて 700年続く祈りと労働、薬草とオリーブの恵み",
+      "url": "https://tsubasa.ana.co.jp/travel/int/italy_tuscany202612/italy_tuscany04/",
+      "published": "2026-12-09T12:00:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-09T05:44:40.272253+00:00"
+    },
+    "https://tsubasa.ana.co.jp/travel/dom/okinawa202612/okinawa202612-04/": {
+      "title": "沖縄のお盆は何が違う？旧盆最終日「ウークイ」に受け継がれる伝統文化",
+      "url": "https://tsubasa.ana.co.jp/travel/dom/okinawa202612/okinawa202612-04/",
+      "published": "2026-12-09T11:59:00+09:00",
+      "author": "",
+      "first_seen": "2026-12-09T05:44:40.272253+00:00"
     }
   },
-  "last_checked": "2026-12-08T07:07:08.806620+00:00",
+  "last_checked": "2026-12-09T05:44:40.272253+00:00",
   "first_page_count": 30
 }
