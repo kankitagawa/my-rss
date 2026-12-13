@@ -644,8 +644,22 @@
       "published": "2026-12-11T00:00:00+09:00",
       "author": "大島依提亜",
       "first_seen": "2026-12-11T10:54:45.339798+00:00"
+    },
+    "https://book.asahi.com/article/17085359": {
+      "title": "日記は未来へのメッセージ 青来有一",
+      "url": "https://book.asahi.com/article/17085359",
+      "published": "2026-12-13T00:00:00+09:00",
+      "author": "青来有一",
+      "first_seen": "2026-12-13T09:06:19.422476+00:00"
+    },
+    "https://book.asahi.com/article/17101536": {
+      "title": "ちょっとだけ専門家 津村記久子",
+      "url": "https://book.asahi.com/article/17101536",
+      "published": "2026-12-13T00:00:00+09:00",
+      "author": "津村記久子",
+      "first_seen": "2026-12-13T09:06:19.422476+00:00"
     }
   },
-  "last_checked": "2026-12-12T11:05:44.956095+00:00",
+  "last_checked": "2026-12-13T09:06:19.422476+00:00",
   "first_page_count": 12
 }
