@@ -2592,7 +2592,7 @@
       "first_seen": "2026-12-12T11:05:44.956095+00:00"
     },
     "https://www.arukikata.co.jp/tokuhain/406443/": {
-      "title": "【アメリカ】サンフランシスコから札幌へ直行！一番機が飛ぶ朝",
+      "title": "【アメリカ】サンフランシスコから札幌へ直行！就航初便が飛ぶ朝",
       "url": "https://www.arukikata.co.jp/tokuhain/406443/",
       "published": "2026-12-12T00:00:00+09:00",
       "author": "美丸（Mimaru）",
@@ -2676,7 +2676,7 @@
       "first_seen": "2026-12-14T09:31:06.479017+00:00"
     },
     "https://www.arukikata.co.jp/tokuhain/406638/": {
-      "title": "【熊本】熊本と福岡の県境にある”素敵な場所”「Bel Endroit」で味わう贅沢秋の味覚満喫ランチ。",
+      "title": "【熊本】熊本と福岡の県境にある”素敵な場所”「Bel Endroit」で味わう贅沢な秋の味覚満喫ランチ。",
       "url": "https://www.arukikata.co.jp/tokuhain/406638/",
       "published": "2026-12-13T00:00:00+09:00",
       "author": "miumiu",
@@ -2704,7 +2704,7 @@
       "first_seen": "2026-12-15T15:25:03.888175+00:00"
     },
     "https://www.arukikata.co.jp/tokuhain/406741/": {
-      "title": "【エジプト】大エジプト博物館(その１/３)",
+      "title": "【エジプト】大エジプト博物館(Grand Stairsほか)",
       "url": "https://www.arukikata.co.jp/tokuhain/406741/",
       "published": "2026-12-14T00:00:00+09:00",
       "author": "テッド＠東京",
@@ -2716,8 +2716,22 @@
       "published": "2026-12-13T00:00:00+09:00",
       "author": "June",
       "first_seen": "2026-12-15T15:25:03.888175+00:00"
+    },
+    "https://www.arukikata.co.jp/tokuhain/407079/": {
+      "title": "【エジプト】大エジプト博物館(Main Galleries)",
+      "url": "https://www.arukikata.co.jp/tokuhain/407079/",
+      "published": "2026-12-16T00:00:00+09:00",
+      "author": "テッド＠東京",
+      "first_seen": "2026-12-16T09:30:13.495604+00:00"
+    },
+    "https://www.arukikata.co.jp/tokuhain/406862/": {
+      "title": "【イギリス】ロンドンのクリスマス・イルミネーションが満喫できるおすすめ散歩ルートをご紹介！",
+      "url": "https://www.arukikata.co.jp/tokuhain/406862/",
+      "published": "2026-12-15T00:00:00+09:00",
+      "author": "kaede",
+      "first_seen": "2026-12-16T09:30:13.495604+00:00"
     }
   },
-  "last_checked": "2026-12-15T15:25:03.888175+00:00",
+  "last_checked": "2026-12-16T09:30:13.495604+00:00",
   "first_page_count": 20
 }
