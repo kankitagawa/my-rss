@@ -700,8 +700,29 @@
       "published": "2026-12-22T00:00:00+09:00",
       "author": "朝日新聞文化部",
       "first_seen": "2026-12-22T02:40:45.034233+00:00"
+    },
+    "https://book.asahi.com/article/17149860": {
+      "title": "「文庫この新刊！」評者・山﨑修平さんが選ぶ 文庫、今年の３点 想像の橋、旅人のように他人のように",
+      "url": "https://book.asahi.com/article/17149860",
+      "published": "2026-12-24T00:00:00+09:00",
+      "author": "山崎修平",
+      "first_seen": "2026-12-24T01:28:35.072000+00:00"
+    },
+    "https://book.asahi.com/article/17149744": {
+      "title": "「文庫この新刊！」評者・武川佑さんが選ぶ 文庫、今年の３点 想像の橋、旅人のように他人のように",
+      "url": "https://book.asahi.com/article/17149744",
+      "published": "2026-12-24T00:00:00+09:00",
+      "author": "武川佑",
+      "first_seen": "2026-12-24T01:28:35.072000+00:00"
+    },
+    "https://book.asahi.com/article/17148997": {
+      "title": "「文庫この新刊！」評者・岩井圭也さんが選ぶ 文庫、今年の３点 想像の橋、旅人のように他人のように",
+      "url": "https://book.asahi.com/article/17148997",
+      "published": "2026-12-24T00:00:00+09:00",
+      "author": "岩井圭也",
+      "first_seen": "2026-12-24T01:28:35.072000+00:00"
     }
   },
-  "last_checked": "2026-12-23T01:23:45.697986+00:00",
+  "last_checked": "2026-12-24T01:28:35.072000+00:00",
   "first_page_count": 12
 }
