@@ -763,8 +763,22 @@
       "published": "2026-12-26T00:00:00+09:00",
       "author": "朝日新聞読書面",
       "first_seen": "2026-12-26T01:10:35.900608+00:00"
+    },
+    "https://book.asahi.com/article/17160668": {
+      "title": "「わからない」から始まる進化 「ダーウィンの呪い」から考える、野球選手の思考 中江有里",
+      "url": "https://book.asahi.com/article/17160668",
+      "published": "2026-12-27T00:00:00+09:00",
+      "author": "中江有里",
+      "first_seen": "2026-12-28T01:05:05.823463+00:00"
+    },
+    "https://book.asahi.com/article/17139525": {
+      "title": "それも私 柴崎友香",
+      "url": "https://book.asahi.com/article/17139525",
+      "published": "2026-12-27T00:00:00+09:00",
+      "author": "柴崎友香",
+      "first_seen": "2026-12-28T01:05:05.823463+00:00"
     }
   },
-  "last_checked": "2026-12-27T00:47:43.889673+00:00",
+  "last_checked": "2026-12-28T01:05:05.823463+00:00",
   "first_page_count": 12
 }
